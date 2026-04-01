@@ -1,0 +1,534 @@
+/* ========== Global Reset & Base Styles ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: black;
+    color: whitesmoke;
+}
+
+/*  Navbar  */
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(0, 61, 153);
+    padding: 10px 0;
+}
+
+.navbar a {
+    color: rgb(232, 240, 249);
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background-color: rgb(0, 86, 179);
+}
+
+/* Hero Section*/
+.hero-section {
+    width: 100%;
+    height: 75vh;
+    background-image: url("welcome.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 75vh;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-section h1,
+.hero-section p {
+    position: relative;
+}
+
+.hero-section h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-section p {
+    font-size: 20px;
+    max-width: 600px;
+}
+
+/* About Page */
+.about-container {
+    padding: 40px;
+    background-color: rgb(26, 58, 82);
+    border-radius: 10px;
+    max-width: 1000px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    
+}
+/*logo img on the Home page */
+.logo img {
+    display: block; 
+    margin: 0 auto;
+    width: 250px; 
+    height: auto;
+}
+
+
+.info {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/*hover effect to the Nav links*/
+.navbar a:active {
+    background-color: rgb(0, 86, 179);
+}
+
+img {
+    object-fit: cover;
+}
+
+.about-container h2, .about-container h3 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.about-container p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: rgb(184, 197, 214);
+    margin-bottom: 20px;
+}
+
+.team-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.team-member {
+    text-align: center;
+    width: 200px;
+}
+
+.team-member img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+/* Nav About Button Section */
+.navaboutbutton {
+    background-color: rgb(26, 58, 82);
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 12px;
+    margin: 40px auto;
+    max-width: 700px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.navaboutbutton:hover {
+    background-color: rgb(0, 86, 179);
+    transform: translateY(-3px);
+}
+
+.navaboutbutton p {
+    font-size: 20px;
+    color: rgb(232, 240, 249);
+    margin-bottom: 20px;
+}
+
+.navaboutbutton .services-button {
+    background-color: rgb(0, 86, 179);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.navaboutbutton .services-button:hover {
+    background-color: rgb(0, 61, 153);
+    transform: translateY(-2px);
+}
+
+
+.navaboutservices,
+.navaboutcontact {
+    background-color: rgb(26, 58, 82);
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 12px;
+    margin: 40px auto;
+    max-width: 700px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.navaboutservices:hover,
+.navaboutcontact:hover {
+    background-color: rgb(0, 86, 179);
+    transform: translateY(-3px);
+}
+
+.navaboutservices p,
+.navaboutcontact p {
+    font-size: 20px;
+    color: rgb(232, 240, 249);
+    margin-bottom: 20px;
+}
+
+.navaboutservices .services-button,
+.navaboutcontact .contact-button {
+    background-color: rgb(0, 86, 179);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.navaboutservices .services-button:hover,
+.navaboutcontact .contact-button:hover {
+    background-color: rgb(0, 61, 153);
+    transform: translateY(-2px);
+}
+
+
+/* Description / Service Section  */
+.description-container,
+.top-software-applications {
+    display: flex;
+    align-items: center;
+    gap: 200px;
+    margin: 30px;
+    padding: 40px;
+    background-color: rgb(26, 58, 82);
+    border-radius: 8px;
+    transition: background-color 0.5s ease, transform 0.3s ease;
+}
+
+.description-container:hover,
+.top-software-applications:hover {
+    background-color: rgb(0, 86, 179);
+}
+
+.description-text,
+.top-software-applications-text {
+    max-width: 600px;
+    padding: 15px;
+    color: rgb(232, 240, 249);
+}
+
+.description-image img,
+.software-application-img img {
+    width: 400px;
+    height: auto;
+    border-radius: 8px;
+    
+}
+
+/* ========== Services Cards  */
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+}
+
+.service-card {
+    background-color: rgb(26, 58, 82);
+    padding: 20px;
+    width: 30%;
+    margin-top: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: background-color 0.5s ease, transform 0.3s ease;
+    color: rgb(232, 240, 249);
+}
+
+.service-card:hover {
+    background-color: rgb(0, 86, 179);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.service-card img {
+    width: 100%;
+    height: 150px;
+    margin-bottom: 15px;
+}
+
+.service-card button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: rgb(0, 86, 179);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.service-card button:hover {
+    background-color: rgb(0, 61, 153);
+}
+
+/*  Service Detail Section */
+.service-detail {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 50px;
+    background-color: rgb(26, 58, 82);
+    border-radius: 8px;
+    margin: 30px 0;
+    color: rgb(232, 240, 249);
+    transition: background-color 0.5s ease, transform 0.3s ease;
+}
+
+.service-detail:hover {
+    background-color: rgb(0, 86, 179);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.detail-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.detail-text {
+    max-width: 600px;
+}
+
+.detail-text h2 {
+    margin-bottom: 15px;
+    color: white;
+}
+
+.detail-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: rgb(184, 197, 214);
+}
+
+/* Flip layout for alternating sections */
+.service-detail:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+/* Responsive  for service detail images */
+@media (max-width: 768px) {
+    .service-detail {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+    .detail-image img {
+        width: 100%;
+        max-width: 600px;
+        height: auto;
+        object-fit: contain;
+    }
+    .service-card {
+        width: 90%;
+        max-width: 600px;
+}
+
+
+    .detail-image {
+        flex: 1 1 45%;
+    }
+    .detail-text {
+        flex: 1 1 50%;
+    }
+
+}
+
+/*Contact Page  */
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 60px 50px;
+    margin: 50px;
+    background-color: rgb(26, 58, 82);
+    border-radius: 10px;
+    transition: background-color 0.5s ease, transform 0.3s ease;
+}
+
+.contact-left {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contact-right {
+    flex: 1;
+    min-width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-right img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    height: 450px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    border: 1px solid rgb(0, 86, 179);
+    border-radius: 6px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: rgb(10, 20, 40);
+    color: rgb(232, 240, 249);
+}
+
+.contact-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.submit-btn {
+    background-color: rgb(0, 86, 179);
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: rgb(0, 61, 153);
+    transform: translateY(-2px);
+}
+
+.form-message {
+    margin-top: 20px;
+    font-size: 16px;
+    color: rgb(184, 197, 214);
+}
+
+/* Footer  */
+footer {
+    background-color: rgb(0, 61, 153);
+    color: rgb(232, 240, 249);
+    text-align: center;
+    padding: 25px 20px;
+}
+
+footer a {
+    color: rgb(168, 213, 255);
+    text-decoration: none;
+    margin: 0 5px;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+/* Footer sections */
+.footer-social,
+.footer-nav,
+.footer-copy {
+    margin-bottom: 15px;
+}
+
+/* Nav Services Buttons  */
+.navservices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 20px;
+    background-color: rgb(10, 20, 40);
+    flex-wrap: wrap;
+}
+
+.services-button,
+.contact-button {
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.4s ease;
+}
+
+.services-button {
+    background-color: rgb(0, 86, 179);
+    color: white;
+}
+
+.services-button:hover {
+    background-color: rgb(0, 61, 153);
+    transform: translateY(-3px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .description-container,
+    .top-software-applications,
+    .service-detail,
+    .about-container,
+    .contact-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .description-image img,
+    .software-application-img img,
+    .detail-image img,
+    .contact-right img {
+        width: 100%;
+        max-width: 400px;
+        margin-top: 20px;
+    }
+}
